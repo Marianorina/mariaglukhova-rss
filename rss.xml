@@ -1,19 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"
-  xmlns:content="http://purl.org/rss/modules/content/"
-  xmlns:atom="http://www.w3.org/2005/Atom">
+  xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Мария Глухова — психолог</title>
     <link>https://mariaglukhova.ru</link>
     <description>Статьи о психологическом взрослении, отношениях с подростками и внутренней опоре</description>
     <language>ru</language>
-    <atom:link href="https://mariaglukhova.ru/rss.xml" rel="self" type="application/rss+xml"/>
 
     <item>
       <title>Почему мы не слышим тело и игнорируем сигналы напряжения</title>
       <link>https://mariaglukhova.ru/vzroslye/telo-signaly-napryazheniya/</link>
       <guid isPermaLink="true">https://mariaglukhova.ru/vzroslye/telo-signaly-napryazheniya/</guid>
-      <pubDate>Tue, 21 Jul 2026 10:00:00 +0300</pubDate>
+      <pubDate>Sat, 26 Jul 2026 10:00:00 +0300</pubDate>
       <category>format-article</category>
       <description><![CDATA[Тело говорит постоянно — учащённым пульсом, изменением дыхания, напряжением мышц. Мы не слышим его не потому, что оно молчит, а потому что научились игнорировать его сигналы.]]></description>
       <enclosure url="https://static.tildacdn.com/tild3461-6530-4962-b638-376535636531/telo-signaly-napryaz.jpg" length="0" type="image/jpeg"/>
@@ -37,7 +35,7 @@
       <title>Почему взрослые боятся и избегают конфликтов</title>
       <link>https://mariaglukhova.ru/vzroslye/strakh-konfliktov/</link>
       <guid isPermaLink="true">https://mariaglukhova.ru/vzroslye/strakh-konfliktov/</guid>
-      <pubDate>Tue, 21 Jul 2026 10:01:00 +0300</pubDate>
+      <pubDate>Fri, 25 Jul 2026 10:00:00 +0300</pubDate>
       <category>format-article</category>
       <description><![CDATA[Страх конфликта — это телесная реакция: нервная система воспринимает столкновение мнений как угрозу и заставляет замолчать, согласиться или сменить тему раньше, чем сознание успевает оценить ситуацию.]]></description>
       <enclosure url="https://static.tildacdn.com/tild3930-6462-4437-a332-316231306365/strakh-konfliktov-co.jpg" length="0" type="image/jpeg"/>
@@ -61,7 +59,7 @@
       <title>Почему мы прокрастинируем и откладываем важные дела</title>
       <link>https://mariaglukhova.ru/vzroslye/prokrastinatsia/</link>
       <guid isPermaLink="true">https://mariaglukhova.ru/vzroslye/prokrastinatsia/</guid>
-      <pubDate>Tue, 21 Jul 2026 10:02:00 +0300</pubDate>
+      <pubDate>Thu, 24 Jul 2026 10:00:00 +0300</pubDate>
       <category>format-article</category>
       <description><![CDATA[Прокрастинация — не сбой в управлении временем, а сбой в регуляции эмоций. Мы избегаем не задачи — мы избегаем дискомфорта, который она вызывает прямо сейчас.]]></description>
       <enclosure url="https://static.tildacdn.com/tild3934-3561-4131-b833-366131633865/prokrastinatsia-cove.jpg" length="0" type="image/jpeg"/>
